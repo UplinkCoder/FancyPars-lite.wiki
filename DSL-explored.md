@@ -22,7 +22,7 @@ The String will be a dedicated token, and the lexer will be able to recognize it
 
 A **NamedElement** is probably the most common element.
 It is akin to Named-Captures in regex.
-It consists of a Group name an, optional "[]" to denote multiple following captures, and a capture name to access it.
+It consists of a Group name, an optional "[]" to denote multiple following captures, and a capture name to access it.
 
 ```D
 This called_oneof
