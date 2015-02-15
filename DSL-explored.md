@@ -12,6 +12,7 @@ Group {
 }
 ```
 **PatternElements** describe the lexical and grammatical pattern of a production.
+PatternElements have to be seperated by commas of there are multiple of them in a group.
 The easiest of them is the StringElement.
 
 A **StringElement** is just a string that has to be matched.
@@ -23,11 +24,14 @@ The String will be a dedicated token, and the lexer will be able to recognize it
 A **NamedElement** is probably the most common element.
 It is akin to Named-Captures in regex.
 It consists of a Group name, an optional "[]" to denote multiple following captures, and a capture name to access it.
+In Order to avoid Superfluous productions, NamedElements which have a production can have a separating StringElement, which you write behind a colon.
 
 ```D
 This called_oneof
 
 That[] called_multipleof
+
+That_[] called_multipleof_seperated_by_comma : ","
 ```
  
 
