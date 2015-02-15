@@ -1,20 +1,16 @@
 ```D
 ASTNode {
 	Identifier {
-		[a-zA-Z_-_][] identifer
-	}
-
-	Number {
-		[0-9][] number
+		[a-zA-Z_][] identifer
 	}
 
 	Group @parent {
-		Identifier name, ? "@", !" " : Identifier annotation, "{",
+		Identifier name, ? "@" : Identifier annotation, "{",
  			PatternElement[] elements : "," / Group[] groups,
 			 "}"
 	}	
 
-	PatternElement {
+	PatternElement @internal {
 		
 		AlternativeElement {
 			PatternElement[] alternatives : "/"
