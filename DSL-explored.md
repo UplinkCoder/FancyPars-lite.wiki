@@ -33,7 +33,16 @@ That[] called_multipleof
 
 That_[] called_multipleof_seperated_by_comma : ","
 ```
- 
+An probably quite uncommon concept in grammars is the FlagElement.
 
+The **FlagElement** is a boolean flag based on the occurrence of a token.
+```D
+? "_" : bool had_leading_underscore
+```
+
+This value can be queried with a so called QueryElement
+```D
+? bool had_leading_underscore : Some_element_to_be_parsed_if_the_condition_was_true
+```
 
 
