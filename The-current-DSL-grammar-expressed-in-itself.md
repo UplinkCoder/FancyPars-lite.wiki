@@ -1,7 +1,7 @@
 ```D
 ASTNode {
 	Identifier {
-		[a-zA-Z_][] identifer
+		[a-zA-Z_][] identifier
 	}
 
 	Group @parent {
