@@ -19,3 +19,42 @@ ConfigNode {
  
 }
 ```
+This will produce the following AST.d
+
+```D
+abstract class ConfigNode {}
+
+class Identifier : ConfigNode {
+	char[] identifier;
+
+	this(char[] identifier) {
+		this.identifier = identifier;
+	}
+}
+
+class String : ConfigNode {
+	char[] string_;
+
+	this(char[] string_) {
+		this.string_ = string_;
+	}
+}
+
+class HostEntry : ConfigNode {
+	Identifier name;
+	String host;
+
+	this(Identifier name, String host) {
+		this.name = name;
+		this.host = host;
+	}
+}
+
+class HostConfig : ConfigNode {
+	HostEntry[] hosts;
+
+	this(HostEntry[] hosts) {
+		this.hosts = hosts;
+	}
+}
+```
