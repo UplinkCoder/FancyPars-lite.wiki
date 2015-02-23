@@ -12,7 +12,7 @@ Group {
 }
 ```
 **PatternElements** describe the lexical and grammatical pattern of a production.
-PatternElements have to be seperated by commas of there are multiple of them in a group.
+PatternElements have to be seperated by commas of there are multiple if them in a group.
 The easiest of them is the StringElement.
 
 A **StringElement** is just a string that has to be matched.
