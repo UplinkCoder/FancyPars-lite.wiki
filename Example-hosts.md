@@ -1,3 +1,10 @@
+```text
+hosts{
+  myhost="www.myhost.com";
+  myhost2="www.myhost2.com";
+}
+```
+
 ```D
 ConfigNode {
   Identifier @internal {
