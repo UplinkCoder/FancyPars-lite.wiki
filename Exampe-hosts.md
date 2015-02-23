@@ -1,14 +1,14 @@
 ```D
 ConfigNode {
-  Identifier {
+  Identifier @internal {
     [a-zA-Z_0-9][] identifier
   } 
 
-  String {
+  String @internal {
      "\"", char[] string_, "\""
   }   
 
-  HostEntry {
+  HostEntry @internal {
     Identifier name, "=", String host 
   }
 
